@@ -28,7 +28,6 @@ global_job_config:
       - make show-args
       - . vault-setup
       - . vault-sem-get-secret ci-reporting
-      - . vault-sem-get-secret v1/ci/kv/service-foundations/cc-mk-include
       - make init-ci
   epilogue:
     always:
