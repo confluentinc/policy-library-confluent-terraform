@@ -7,7 +7,7 @@
 ## Description
 
 There are many approaches to naming a Kafka topic. Some criteria may include
-the topic's department or busisness unit, dataset type, data format (AVRO,
+the topic's department or business unit, dataset type, data format (AVRO,
 JSON, Protobuf, etc...). 
 
 This policy can be used to enforce a structure around topic naming standards.

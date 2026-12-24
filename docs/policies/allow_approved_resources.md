@@ -13,7 +13,7 @@ created, it may make sense from a business or organisational approach to not
 allow any new environments to be created. The same applies for clusters; there
 may be a use-case for a limited set of clusters that have been pre-provisioned.
 
-This policy allows only certain, specified resources from being created. By
+This policy allows only certain, specified resources to be created. By
 default, the `approved_resources` list is configured as follows:
 
 ```

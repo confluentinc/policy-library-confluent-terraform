@@ -9,7 +9,7 @@
 When API Keys are created, they are given a free-form description. To aid in
 tracking and accountability, this policy ensures that a standard is applied to
 this field. This field must match a regular expression, which by default is
-`^Owner:.*"`. This can be overridden by proving a custom parameter to the
+`"^Owner:.*"`. This can be overridden by providing a custom parameter to the
 `apikey_name_regex` param.
 
 Note that this policy applies to the `description` field, not `display_name`.
