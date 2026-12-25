@@ -15,5 +15,5 @@ expressions that must match the cloud region.
 
 There may be a requirement in the future to be able to specify the cloud
 provider and cloud region, in the case that regions in different cloud
-providers become similarly named. In that case, an addtional custom policy may
+providers become similarly named. In that case, an additional custom policy may
 be developed.

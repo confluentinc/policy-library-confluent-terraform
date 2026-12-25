@@ -12,5 +12,5 @@ speed up development times, it can also lead to loss of information (as data is
 written to unexpected or incorrect topics).
 
 In general, best practice is to create all required topics so that they can be
-accounted for and managed appropraitely. This policy ensures that clusters
+accounted for and managed appropriately. This policy ensures that clusters
 cannot be configured to enable this feature.

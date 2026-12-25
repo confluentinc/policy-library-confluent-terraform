@@ -6,7 +6,7 @@ Terraform Cloud/Enterprise users can use the policies in this library to
 establish an initial policy-as-code framework as they onboard new and
 additional use-cases in Confluent.
 
-The policies primarily resources created and managed by the [Confluent Provider](https://registry.terraform.io/providers/confluentinc/confluent/latest).
+The policies primarily govern resources created and managed by the [Confluent Provider](https://registry.terraform.io/providers/confluentinc/confluent/latest).
 
 > **NOTE:**
 >

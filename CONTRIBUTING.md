@@ -33,13 +33,13 @@ odd problems, but discussions and opinions don't agree with 510 of them - or
 this change needs to extract the single interesting patch from somewhere
 within the huge pile of source, and that gives a lot of extra work.
 
-Preferably, each fix that correct a problem should be in its own patch/commit
+Preferably, each fix that corrects a problem should be in its own patch/commit
 with its own description/commit message stating exactly what they correct so
 that all changes can be selectively applied by the maintainer or other
 interested parties.
 
 Also, separate changes enable bisecting much better when we track problems
-and regression in the future.
+and regressions in the future.
 
 ### Patch Against Recent Sources
 
